@@ -1,0 +1,5 @@
+.venv/
+.DS_Store
+bridge.log
+__pycache__/
+*.pyc

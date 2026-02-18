@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JARVIS - Assistant</title>
+    <link rel="stylesheet" href="style.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;700;900&family=Inter:wght@300;400;600&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <div class="background-overlay"></div>
+    <div class="scanline"></div>
+
+    <main class="jarvis-container">
+        <!-- Main Circular HUD -->
+        <div class="hud-center">
+            <div class="ring outer-ring"></div>
+            <div class="ring middle-ring"></div>
+            <div class="ring inner-ring">
+                <div class="core-glow"></div>
+                <div class="core-content">
+                    <span id="status-text">SYSTEM ONLINE</span>
+                </div>
+            </div>
+
+            <!-- Dynamic HUD Elements -->
+            <div class="hud-orbit">
+                <div class="orbit-item item-1">DATA FLOW: STABLE</div>
+                <div class="orbit-item item-2">AI CORE: READY</div>
+                <div class="orbit-item item-3">SECURE LINK: ACTIVE</div>
+            </div>
+        </div>
+
+        <!-- Sidebar Info -->
+        <div class="sidebar left">
+            <div class="info-box">
+                <label>SYSTEM TIME</label>
+                <span id="time-display">00:00:00</span>
+            </div>
+            <div class="info-box">
+                <label>SYSTEM DATE</label>
+                <span id="date-display">JAN 01, 2026</span>
+            </div>
+        </div>
+
+        <div class="sidebar right">
+            <div class="info-box text-right">
+                <label>CPU LOAD</label>
+                <span id="cpu-load">12%</span>
+            </div>
+            <div class="info-box text-right">
+                <label>MEMORY</label>
+                <span id="mem-usage">4.2 GB</span>
+            </div>
+            <div class="info-box text-right">
+                <label>BATTERY</label>
+                <span id="battery-status">SCANNING...</span>
+            </div>
+        </div>
+
+        <!-- Voice Interaction Bar -->
+        <div class="interaction-footer">
+            <div class="voice-visualizer" id="visualizer">
+                <div class="bar"></div>
+                <div class="bar"></div>
+                <div class="bar"></div>
+                <div class="bar"></div>
+                <div class="bar"></div>
+            </div>
+            <button id="start-btn" class="jarvis-trigger">
+                <span class="btn-text">INITIALIZE VOICE</span>
+            </button>
+            <div id="transcript" class="transcript-display">Consulting database...</div>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
